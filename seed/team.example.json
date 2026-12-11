@@ -1,0 +1,130 @@
+{
+ "_说明": "示例：复制为 seed/team.json，换成你自己的飞书应用 App ID、多维表格链接和表编号；不放这个文件时，启动后在「设置」里自己连接。",
+ "base": {
+  "url": "https://your-company.feishu.cn/wiki/bas0001EXAMPLE",
+  "appToken": "bas0002EXAMPLE",
+  "tables": {
+   "tasks": "tbl0003EXAMPLE",
+   "types": "tbl0004EXAMPLE",
+   "items": "tbl0005EXAMPLE",
+   "members": "tbl0006EXAMPLE",
+   "events": "tbl0007EXAMPLE",
+   "settings": "tbl0008EXAMPLE"
+  },
+  "memberTable": "tbl0009EXAMPLE",
+  "mode": "write"
+ },
+ "fieldMap": {
+  "title": "任务",
+  "status": "状态",
+  "priority": "优先级",
+  "owner": "任务执行人",
+  "due": "截止时间",
+  "content": "任务详情",
+  "plannedStart": "-",
+  "forecast": "-",
+  "item": "-",
+  "requestedDue": "-",
+  "usage": "-",
+  "acceptance": "-",
+  "delayReason": "-",
+  "note": "备注",
+  "source": "-",
+  "id": "-",
+  "deliveredOn": "实际完成时间"
+ },
+ "statusMap": {
+  "新提需": "未开始",
+  "待评估": "未开始",
+  "已排期": "未开始",
+  "进行中": "进行中",
+  "待验收": "进行中",
+  "已交付": "已完成",
+  "已归档": "已完成",
+  "已取消": "已停滞"
+ },
+ "statusBack": {
+  "未开始": "已排期",
+  "进行中": "进行中",
+  "已完成": "已交付"
+ },
+ "stuckValue": "已停滞",
+ "appId": "cli_your_app_id",
+ "company": {
+  "appToken": "bas0010EXAMPLE",
+  "url": "https://your-company.feishu.cn/base/bas0010EXAMPLE",
+  "tables": {
+   "members": "tbl0012EXAMPLE",
+   "settings": "tbl0013EXAMPLE",
+   "releases": "tbl0014EXAMPLE",
+   "packages": "tbl0015EXAMPLE"
+  }
+ },
+ "teams": [
+  {
+   "lead": "林子涵",
+   "name": "品牌营销（已有表格接入示例）",
+   "appToken": "bas0002EXAMPLE",
+   "url": "https://your-company.feishu.cn/wiki/bas0001EXAMPLE",
+   "tables": {
+    "tasks": "tbl0003EXAMPLE",
+    "types": "tbl0004EXAMPLE",
+    "items": "tbl0005EXAMPLE",
+    "events": "tbl0007EXAMPLE",
+    "daily": "tbl0022EXAMPLE",
+    "settings": "tbl0008EXAMPLE"
+   },
+   "fieldMap": {
+    "title": "任务",
+    "status": "状态",
+    "priority": "优先级",
+    "owner": "任务执行人",
+    "due": "截止时间",
+    "content": "任务详情",
+    "plannedStart": "-",
+    "forecast": "-",
+    "item": "-",
+    "requestedDue": "-",
+    "usage": "-",
+    "acceptance": "-",
+    "delayReason": "-",
+    "note": "备注",
+    "source": "-",
+    "id": "-",
+    "deliveredOn": "实际完成时间"
+   },
+   "statusMap": {
+    "新提需": "未开始",
+    "待评估": "未开始",
+    "已排期": "未开始",
+    "进行中": "进行中",
+    "待验收": "进行中",
+    "已交付": "已完成",
+    "已归档": "已完成",
+    "已取消": "已停滞"
+   },
+   "statusBack": {
+    "未开始": "已排期",
+    "进行中": "进行中",
+    "已完成": "已交付"
+   },
+   "stuckValue": "已停滞",
+   "memberTable": "tbl0009EXAMPLE"
+  },
+  {
+   "lead": "老白",
+   "name": "需求管家·示例部门·老白",
+   "appToken": "bas0025EXAMPLE",
+   "url": "https://your-company.feishu.cn/base/bas0025EXAMPLE",
+   "tables": {
+    "tasks": "tbl0027EXAMPLE",
+    "types": "tbl0028EXAMPLE",
+    "items": "tbl0029EXAMPLE",
+    "events": "tbl0030EXAMPLE",
+    "daily": "tbl0031EXAMPLE",
+    "settings": "tbl0032EXAMPLE"
+   }
+  }
+ ],
+ "teamsV": 1
+}

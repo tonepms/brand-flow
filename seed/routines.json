@@ -1,0 +1,220 @@
+[
+ {
+  "id": "D01",
+  "title": "确认当天 P0、P1",
+  "owners": [
+   "林子涵"
+  ],
+  "freq": "daily",
+  "days": [],
+  "hours": 0.5,
+  "note": "上午 10 点前",
+  "type": "部门管理",
+  "enabled": true,
+  "time": "10:00"
+ },
+ {
+  "id": "D02",
+  "title": "第二天给设计的文案定稿",
+  "owners": [
+   "林子涵"
+  ],
+  "freq": "daily",
+  "days": [],
+  "hours": 1,
+  "note": "下午 6 点前",
+  "type": "小红书内容",
+  "enabled": true,
+  "time": "17:00"
+ },
+ {
+  "id": "D03",
+  "title": "看投放数据并记录调整（早晚各一次）",
+  "owners": [
+   "苏雨晴"
+  ],
+  "freq": "daily",
+  "days": [],
+  "hours": 1,
+  "note": "早、晚各一次",
+  "type": "公域投放",
+  "enabled": true,
+  "time": "10:00"
+ },
+ {
+  "id": "D04",
+  "title": "线索分配和画像补齐",
+  "owners": [
+   "苏雨晴"
+  ],
+  "freq": "daily",
+  "days": [],
+  "hours": 0.5,
+  "note": "",
+  "type": "公域投放",
+  "enabled": true,
+  "time": ""
+ },
+ {
+  "id": "D05",
+  "title": "当天达人稿件审完",
+  "owners": [
+   "苏雨晴"
+  ],
+  "freq": "daily",
+  "days": [],
+  "hours": 0.5,
+  "note": "",
+  "type": "达人种草",
+  "enabled": true,
+  "time": ""
+ },
+ {
+  "id": "D06",
+  "title": "确认当天设计单",
+  "owners": [
+   "许嘉怡"
+  ],
+  "freq": "daily",
+  "days": [],
+  "hours": 0.25,
+  "note": "上午",
+  "type": "设计出品",
+  "enabled": true,
+  "time": "10:00"
+ },
+ {
+  "id": "D07",
+  "title": "交付切图上传素材库",
+  "owners": [
+   "许嘉怡"
+  ],
+  "freq": "daily",
+  "days": [],
+  "hours": 0.5,
+  "note": "交付当天",
+  "type": "素材库",
+  "enabled": true,
+  "time": ""
+ },
+ {
+  "id": "D08",
+  "title": "写日报",
+  "owners": [
+   "林子涵",
+   "苏雨晴",
+   "许嘉怡"
+  ],
+  "freq": "daily",
+  "days": [],
+  "hours": 0.25,
+  "note": "按日报规范",
+  "type": "部门管理",
+  "enabled": true,
+  "time": "18:00"
+ },
+ {
+  "id": "D09",
+  "title": "部门周会",
+  "owners": [
+   "林子涵",
+   "苏雨晴",
+   "许嘉怡"
+  ],
+  "freq": "weekly",
+  "days": [
+   1
+  ],
+  "hours": 1,
+  "note": "上午，林子涵组织",
+  "type": "部门管理",
+  "enabled": true,
+  "time": "10:30"
+ },
+ {
+  "id": "D10",
+  "title": "流量复盘会",
+  "owners": [
+   "苏雨晴",
+   "林子涵"
+  ],
+  "freq": "weekly",
+  "days": [
+   2,
+   4
+  ],
+  "hours": 0.5,
+  "note": "苏雨晴组织，会后 2 小时内发结论",
+  "type": "公域投放",
+  "enabled": true,
+  "time": "14:00"
+ },
+ {
+  "id": "D11",
+  "title": "选题会",
+  "owners": [
+   "林子涵",
+   "苏雨晴",
+   "许嘉怡"
+  ],
+  "freq": "weekly",
+  "days": [
+   3
+  ],
+  "hours": 1,
+  "note": "林子涵组织，产出下周选题表",
+  "type": "小红书内容",
+  "enabled": true,
+  "time": "10:30"
+ },
+ {
+  "id": "D12",
+  "title": "月度设计需求会",
+  "owners": [
+   "林子涵",
+   "苏雨晴",
+   "许嘉怡"
+  ],
+  "freq": "monthly",
+  "days": [
+   20
+  ],
+  "hours": 1,
+  "note": "许嘉怡组织",
+  "type": "部门管理",
+  "enabled": true,
+  "time": "14:00"
+ },
+ {
+  "id": "D13",
+  "title": "收齐下月设计需求",
+  "owners": [
+   "许嘉怡"
+  ],
+  "freq": "monthly",
+  "days": [
+   22
+  ],
+  "hours": 0.5,
+  "note": "",
+  "type": "部门管理",
+  "enabled": true,
+  "time": ""
+ },
+ {
+  "id": "D14",
+  "title": "月度复盘",
+  "owners": [
+   "林子涵",
+   "苏雨晴",
+   "许嘉怡"
+  ],
+  "freq": "monthend",
+  "days": [],
+  "hours": 2,
+  "note": "最后一个工作日，林子涵组织",
+  "type": "部门管理",
+  "enabled": true,
+  "time": "15:00"
+ }
+]

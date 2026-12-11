@@ -1,0 +1,63 @@
+{
+ "types": [
+  {
+   "name": "招聘",
+   "scope": "岗位发布、简历筛选、面试安排、录用通知",
+   "owner": "何静",
+   "collaborators": [
+    "周敏"
+   ],
+   "color": "#2f6fed",
+   "freq": "",
+   "enabled": true
+  },
+  {
+   "name": "入离职",
+   "scope": "入职手续、合同签署、离职交接",
+   "owner": "何静",
+   "collaborators": [],
+   "color": "#2f6fed",
+   "freq": "",
+   "enabled": true
+  },
+  {
+   "name": "培训",
+   "scope": "新人培训、课程组织、培训资料",
+   "owner": "何静",
+   "collaborators": [],
+   "color": "#2f6fed",
+   "freq": "",
+   "enabled": true
+  },
+  {
+   "name": "考勤薪酬",
+   "scope": "考勤统计、工资核算、社保公积金",
+   "owner": "吴涛",
+   "collaborators": [
+    "周敏"
+   ],
+   "color": "#2f6fed",
+   "freq": "",
+   "enabled": true
+  },
+  {
+   "name": "行政采购",
+   "scope": "办公用品采购、快递、工位、会议室、保洁",
+   "owner": "吴涛",
+   "collaborators": [],
+   "color": "#2f6fed",
+   "freq": "",
+   "enabled": true
+  },
+  {
+   "name": "制度绩效",
+   "scope": "制度修订、绩效方案、绩效考核",
+   "owner": "周敏",
+   "collaborators": [],
+   "color": "#2f6fed",
+   "freq": "",
+   "enabled": true
+  }
+ ],
+ "items": []
+}

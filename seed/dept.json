@@ -1,0 +1,85 @@
+{
+ "name": "品牌营销部",
+ "brief": "品牌内容、投放、店铺、设计和物料",
+ "excludePeople": [
+  "吴桐"
+ ],
+ "excludeProjects": [
+  "已停的旧项目"
+ ],
+ "claims": [
+  {
+   "name": "厂区面积",
+   "old": [
+    "3500㎡",
+    "3500平方米"
+   ],
+   "now": "3600㎡",
+   "scope": "自有物料、给过三方的物料、素材库、店铺主图详情页、已发笔记"
+  },
+  {
+   "name": "基地面积",
+   "old": [
+    "1100亩"
+   ],
+   "now": "1048亩基地",
+   "scope": "自有物料、三方物料、素材库"
+  },
+  {
+   "name": "产品抽检合格率",
+   "old": [],
+   "now": "100%，连续 12 个月抽检全部合格",
+   "scope": "全部"
+  }
+ ],
+ "priorities": {
+  "P0": "口径更正、违禁词高风险、商品下架、投放异常、管理层点名的当天急件",
+  "P1": "有固定上线日期的：节日节气、线下活动、商品上架、投放日常调整、复盘会",
+  "P2": "常规生产：笔记、视频、达人种草、合伙人/销售物料、PPT",
+  "P3": "探索和沉淀：工具试用、素材整理、资料归档"
+ },
+ "excludeWords": [
+  "刷单",
+  "刷销量",
+  "补单"
+ ],
+ "members": [
+  {
+   "id": "m1",
+   "name": "周航",
+   "role": "manager",
+   "admin": true,
+   "schedulable": false,
+   "openId": "",
+   "duty": "系统配置"
+  },
+  {
+   "id": "m2",
+   "name": "林子涵",
+   "role": "manager",
+   "admin": false,
+   "lead": true,
+   "schedulable": true,
+   "openId": "",
+   "duty": "定优先级、批准插队、内容主线与文案定稿、视频剪辑、营销方案、对外三方"
+  },
+  {
+   "id": "m3",
+   "name": "苏雨晴",
+   "role": "executor",
+   "admin": false,
+   "schedulable": true,
+   "openId": "",
+   "duty": "公域投放、达人种草、店铺上架、笔记发布、矩阵号、拍摄执行、技术提需"
+  },
+  {
+   "id": "m4",
+   "name": "许嘉怡",
+   "role": "executor",
+   "admin": false,
+   "schedulable": true,
+   "openId": "",
+   "duty": "海报、笔记配图、主图详情页、线下物料、PPT、包装渲染"
+  }
+ ]
+}

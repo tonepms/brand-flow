@@ -1,0 +1,16 @@
+// 读飞书日历：自己的日程带标题，只留本机；管理层看他人只取忙闲时段，不含标题
+import { addDays, ymd, hm, iso, toMs } from '../engine/cal.mjs'; import { mins } from '../people.mjs';
+export function makeCalendar({ db, svc, feishu }) { const st = { at: 0, error: '', count: 0 };
+  const use = () => { const u = db.config().feishu.use; return u.calendar?.conn ? u.calendar : u.messages; };
+  /** 一段时间按天切开 → {date:[[起,止,标题,全天]]} */
+  function cut(map, a, b, title) { for (let d = ymd(a), i = 0; i < 20; d = addDays(d, 1), i++) { const ds = toMs(d), de = ds + 864e5, x = Math.max(a, ds), y = Math.min(b, de); if (x >= b) break; if (y > x) (map[d] ||= []).push([Math.round((x - ds) / 6e4), Math.round((y - ds) / 6e4), title]); } }
+  async function refresh() {
+    const c = db.config().feishu; if (!c.calendar?.enabled || !use()?.conn) { if (db.kv.get('busy')) { db.kv.set('busy', null); db.rev++; svc.refresh(); } return st; }
+    const u = use(), today = svc.today(), from = toMs(today), to = toMs(addDays(today, 14)), busy = {}, me = svc.me() || ''; st.error = '';
+    try { const r = await feishu.pages(t => feishu.call(u.conn, u.as, 'GET', '/open-apis/calendar/v4/calendars/primary/events/instance_view', { params: { start_time: String(Math.floor(from / 1000)), end_time: String(Math.floor(to / 1000)), page_token: t } })), map = {}; let n = 0;
+      for (const e of r.items) { if (e.status === 'cancelled' || e.self_rsvp_status === 'decline' || e.free_busy_status === 'free') continue; const ti = String(e.summary || '日程').slice(0, 60); if (e.start_time?.date) { const end = e.end_time?.date || e.start_time.date; for (let d = e.start_time.date, i = 0; d <= end && i < 15; d = addDays(d, 1), i++) (map[d] ||= []).push([0, 0, ti, true]); continue; } const a = +e.start_time?.timestamp * 1000, b = +e.end_time?.timestamp * 1000; if (b > a) { cut(map, a, b, ti); n++; } } st.count = n; if (me) busy[me] = map; } catch (e) { st.error = /Unauthorized|re-authorization|calendar:calendar|99991679|99991672/.test(e.message) ? '还没有日历授权：到 设置 → 飞书身份 点「授权 user 身份」重新授权一次' : '我的日历：' + e.message; }
+    if (svc.fullView()) { const app = feishu.app(db.connections.get(u.conn))?.appId, ids = svc.members().filter(m => m.schedulable && m.name !== me && m.openIds?.[app]).map(m => [m.openIds[app], m.name]); try { if (ids.length) for (let k = 0; k < 15; k += 5) { const d = await feishu.call(u.conn, u.as, 'POST', '/open-apis/calendar/v4/freebusy/batch', { data: { time_min: iso(from + k * 864e5), time_max: iso(Math.min(to, from + (k + 5) * 864e5)), user_ids: ids.map(x => x[0]) } }); for (const l of d.freebusy_lists || []) { const n = ids.find(x => x[0] === l.user_id)?.[1]; if (!n) continue; busy[n] ||= {}; for (const f of l.freebusy_items || []) { const a = Date.parse(f.start_time), b = Date.parse(f.end_time); if (b > a && f.rsvp_status !== 'decline') cut(busy[n], a, b, ''); } } } } catch (e) { st.error = [st.error, '他人忙闲：' + e.message].filter(Boolean).join('；'); } }
+    const old = db.kv.get('busy') || {}; for (const n of Object.keys(old)) if (!busy[n] && st.error) busy[n] = old[n]; if (JSON.stringify(old) !== JSON.stringify(busy)) { db.kv.set('busy', busy); db.rev++; svc.refresh(); } st.at = Date.now(); return st; }
+  return { refresh, status: () => ({ ...st, time: st.at ? hm(st.at) : '' }) };
+}
+export { mins };

@@ -1,0 +1,5 @@
+// 预填本机：DeepSeek 供应商（不含 Key）。公司应用、表格由 seed/team.json 提供
+import { createHub } from '../server/index.mjs'; const hub = createHub({ jobs: false, mode: 'local' }), { db } = hub;
+if (!db.providers.all().some(p => /deepseek/i.test(p.baseUrl))) db.providers.put({ id: 'p-deepseek', ts: Date.now(), name: 'DeepSeek', kind: 'openai', baseUrl: 'https://api.deepseek.com', model: 'deepseek-flash', order: 1, enabled: true, jsonMode: true, headers: {} });
+if (db.config().feishu.base.mode === 'off') { const raw = db.kv.get('config'); raw.feishu.base.mode = 'read'; raw.feishu.use.send = { conn: 'k-company', as: 'bot' }; db.setConfig(raw); }
+const f = db.config().feishu; console.log({ providers: db.providers.all().map(p => [p.name, p.model, !!p.keyEnc]), conns: db.connections.all().map(c => [c.name, c.kind, !!c.secretEnc, c.tested?.check?.missing?.map(m => m.scope)]), use: Object.fromEntries(Object.entries(f.use).map(([k, v]) => [k, v.conn + '/' + v.as])), base: [f.base.mode, f.base.appToken.slice(0, 5), f.base.memberTable, f.base.tables.tasks], collect: f.collect, notify: f.notify }); hub.close();

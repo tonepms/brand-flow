@@ -1,0 +1,6 @@
+#!/bin/bash
+# 打包 Windows 绿色版 zip（x64）。ELECTRON_ZIP 可指定 electron-v*-win32-x64.zip
+set -euo pipefail; cd "$(dirname "$0")/.."; ./scripts/check.sh
+Z="${ELECTRON_ZIP:-$(find "$HOME/Library/Caches/electron" -name 'electron-v*-win32-x64.zip' 2>/dev/null | head -1)}"; [ -f "$Z" ] || [ -f dist/win/BrandFlow/BrandFlow.exe ] || { echo "找不到 Windows 版 Electron zip"; exit 1; }
+VER=$(python3 -c "import json;print(json.load(open('package.json'))['version'])"); D="dist/win/BrandFlow"; mkdir -p "$D"; if [ -f "$Z" ]; then unzip -qo "$Z" -d "$D" -x resources/default_app.asar; mv -f "$D/electron.exe" "$D/BrandFlow.exe"; "${NODE:-node}" scripts/win-icon.cjs "$D/BrandFlow.exe" desktop/icons/icon.ico; else echo "缓存里没有 Electron，复用 dist/win 里已解开的外壳"; fi; mkdir -p "$D/resources/app"; rsync -a --delete --delete-excluded --exclude history.json package.json server web desktop seed "$D/resources/app/"; if [ -n "${DEPT:-}" ]; then [ -f "depts/$DEPT/dept.json" ] || { echo "没有 depts/$DEPT/dept.json"; exit 1; }; rm -f "$D/resources/app/seed/"team.json "$D/resources/app/seed/"model.json; cp depts/"$DEPT"/*.json "$D/resources/app/seed/"; echo "已换成部门 $DEPT"; fi
+O="$PWD/dist/BrandFlow-Windows-$VER.zip"; (cd dist/win && zip -qr "$O.tmp" BrandFlow && mv -f "$O.tmp" "$O"); echo "完成 $O"

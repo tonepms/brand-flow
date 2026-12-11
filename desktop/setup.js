@@ -1,0 +1,1 @@
+const e = document.getElementById('e'); document.getElementById('c').onclick = async () => { e.textContent = await window.bf.setup({ mode: 'client', url: document.getElementById('u').value.trim() }); }; document.getElementById('l').onclick = async () => { e.textContent = await window.bf.setup({ mode: 'local' }); };

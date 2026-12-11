@@ -1,0 +1,10 @@
+node_modules/
+dist/
+data/
+*.log
+.DS_Store
+release-key.pem
+seed/team.json
+seed/history.json
+seed/model.json
+seed/release-pub.pem

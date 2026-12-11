@@ -1,0 +1,39 @@
+{
+ "name": "人事行政部",
+ "brief": "招聘、员工关系、绩效薪酬和行政后勤",
+ "excludePeople": [],
+ "excludeProjects": [],
+ "claims": [],
+ "excludeWords": [],
+ "priorities": {},
+ "members": [
+  {
+   "openId": "",
+   "admin": true,
+   "id": "h1",
+   "name": "周敏",
+   "role": "manager",
+   "lead": true,
+   "schedulable": true,
+   "duty": "制度、绩效、薪酬审核"
+  },
+  {
+   "openId": "",
+   "admin": false,
+   "id": "h2",
+   "name": "何静",
+   "role": "executor",
+   "schedulable": true,
+   "duty": "招聘、入职、培训"
+  },
+  {
+   "openId": "",
+   "admin": false,
+   "id": "h3",
+   "name": "吴涛",
+   "role": "executor",
+   "schedulable": true,
+   "duty": "考勤、行政采购、会议室、办公环境"
+  }
+ ]
+}

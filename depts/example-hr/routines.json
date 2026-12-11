@@ -1,0 +1,33 @@
+[
+ {
+  "id": "R1",
+  "title": "招聘周会",
+  "owners": [
+   "周敏",
+   "何静"
+  ],
+  "freq": "weekly",
+  "days": [
+   1
+  ],
+  "hours": 1,
+  "time": "09:30",
+  "type": "招聘",
+  "enabled": true,
+  "note": ""
+ },
+ {
+  "id": "R2",
+  "title": "核对考勤",
+  "owners": [
+   "吴涛"
+  ],
+  "freq": "daily",
+  "days": [],
+  "hours": 0.5,
+  "time": "",
+  "type": "考勤薪酬",
+  "enabled": true,
+  "note": ""
+ }
+]

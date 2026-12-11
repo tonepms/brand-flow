@@ -1,0 +1,862 @@
+{
+ "types": [
+  {
+   "name": "公域投放",
+   "color": "#2f6fed",
+   "scope": "聚光、乘风、千帆计划新建和调价；留资卡片；线索分配；流量复盘会；名单解锁",
+   "owner": "苏雨晴",
+   "collaborators": [
+    "林子涵"
+   ],
+   "freq": "每天",
+   "enabled": true
+  },
+  {
+   "name": "小红书内容",
+   "color": "#e0457b",
+   "scope": "选题、笔记文案、笔记发布；产品100问、城市来信；矩阵号和员工号内容；公众号推文",
+   "owner": "林子涵",
+   "collaborators": [
+    "苏雨晴",
+    "许嘉怡"
+   ],
+   "freq": "每周2～3篇",
+   "enabled": true
+  },
+  {
+   "name": "视频内容",
+   "color": "#8e5cd9",
+   "scope": "视频号规划、脚本、拍摄、剪辑；工厂端素材；新品测评实验；三方广告创意",
+   "owner": "林子涵",
+   "collaborators": [
+    "苏雨晴"
+   ],
+   "freq": "每周1～2条在制",
+   "enabled": true
+  },
+  {
+   "name": "达人种草",
+   "color": "#f0a030",
+   "scope": "达人招募筛选、寄样、审稿发布、催稿、素材归档；会员测评笔记",
+   "owner": "苏雨晴",
+   "collaborators": [
+    "林子涵"
+   ],
+   "freq": "每月15～20位",
+   "enabled": true
+  },
+  {
+   "name": "电商店铺",
+   "color": "#14a3a3",
+   "scope": "各平台上架、价格、主图详情页、店铺开通、第三方代运营对接、发货对接",
+   "owner": "苏雨晴",
+   "collaborators": [
+    "许嘉怡"
+   ],
+   "freq": "按上新",
+   "enabled": true
+  },
+  {
+   "name": "设计出品",
+   "color": "#3fae5a",
+   "scope": "节日节气海报、政策海报、合伙人和销售物料、PPT、包装渲染、日历年报",
+   "owner": "许嘉怡",
+   "collaborators": [
+    "林子涵"
+   ],
+   "freq": "每天",
+   "enabled": true
+  },
+  {
+   "name": "线下活动物料",
+   "color": "#9bc53d",
+   "scope": "沙龙、展会、网球场广告、万圣节摊位等物料设计和制作对接",
+   "owner": "许嘉怡",
+   "collaborators": [
+    "林子涵"
+   ],
+   "freq": "每月1～2场",
+   "enabled": true
+  },
+  {
+   "name": "营销策划",
+   "color": "#5a7bb5",
+   "scope": "整合营销方案、内容主线、节点推广方案、活动策划、三方服务评估",
+   "owner": "林子涵",
+   "collaborators": [
+    "苏雨晴"
+   ],
+   "freq": "每月",
+   "enabled": true
+  },
+  {
+   "name": "合规与口径",
+   "color": "#c0392b",
+   "scope": "违禁词整改、宣传口径更正、物料替换、紧急下架",
+   "owner": "林子涵",
+   "collaborators": [],
+   "freq": "不定期，来了就是P0",
+   "enabled": true
+  },
+  {
+   "name": "素材库",
+   "color": "#b08a5a",
+   "scope": "素材上传、分类、命名、历史素材整理",
+   "owner": "苏雨晴",
+   "collaborators": [],
+   "freq": "每次交付后",
+   "enabled": true
+  },
+  {
+   "name": "数据与系统",
+   "color": "#1f5f8b",
+   "scope": "订单线索看板、系统后台优化、技术提需、月度数据报告、OKR",
+   "owner": "苏雨晴",
+   "collaborators": [],
+   "freq": "每周",
+   "enabled": true
+  },
+  {
+   "name": "工具与AI",
+   "color": "#e3c33a",
+   "scope": "WorkBuddy、矩阵工作台、模力漫、可灵等工具试用和工作流搭建",
+   "owner": "林子涵",
+   "collaborators": [],
+   "freq": "每周",
+   "enabled": true
+  },
+  {
+   "name": "部门管理",
+   "color": "#7a8494",
+   "scope": "周会、需求收集会、排期、设计评分机制、日报规范",
+   "owner": "林子涵",
+   "collaborators": [
+    "许嘉怡"
+   ],
+   "freq": "每周",
+   "enabled": true
+  }
+ ],
+ "items": [
+  {
+   "id": "W01",
+   "type": "公域投放",
+   "name": "投放计划新建（聚光、乘风、千帆）",
+   "priority": "P1",
+   "owner": "苏雨晴",
+   "stdText": "半天",
+   "hours": 3,
+   "leadDays": 0,
+   "flow": "方案 → 林子涵确认 → 上线 → 24小时观测",
+   "acceptance": "计划写进投放台账（人群、出价、预算）；上线24小时内有消耗数据",
+   "keywords": [
+    "新建计划",
+    "建计划",
+    "计划新建",
+    "投放计划",
+    "上计划"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W02",
+   "type": "公域投放",
+   "name": "出价、人群日常调整",
+   "priority": "P1",
+   "owner": "苏雨晴",
+   "stdText": "当天",
+   "hours": 1,
+   "leadDays": 0,
+   "flow": "看数据 → 调整 → 记台账",
+   "acceptance": "每次调整写清原因和前后数值，下次复盘会能对比",
+   "keywords": [
+    "出价",
+    "调价",
+    "人群",
+    "定向",
+    "预算调整",
+    "上调",
+    "下调"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W03",
+   "type": "公域投放",
+   "name": "投放异常处理",
+   "priority": "P0",
+   "owner": "苏雨晴",
+   "stdText": "2小时内",
+   "hours": 2,
+   "leadDays": 0,
+   "flow": "发现 → 报林子涵 → 调整 → 观测",
+   "acceptance": "当天消耗恢复，或单个有效成本回到上周水平",
+   "keywords": [
+    "投放异常",
+    "消耗为0",
+    "没消耗",
+    "成本翻倍",
+    "跑不动"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W04",
+   "type": "公域投放",
+   "name": "流量复盘会",
+   "priority": "P1",
+   "owner": "苏雨晴",
+   "stdText": "会前1天数据备好",
+   "hours": 2,
+   "leadDays": 0,
+   "flow": "数据 → 会议 → 结论 → 动作",
+   "acceptance": "会上有消耗、进线、留资、有效名单、单个有效成本；会后2小时内发结论",
+   "keywords": [
+    "流量复盘",
+    "复盘会"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W05",
+   "type": "公域投放",
+   "name": "流量月度复盘报告",
+   "priority": "P1",
+   "owner": "苏雨晴",
+   "stdText": "月末3天内",
+   "hours": 6,
+   "leadDays": 0,
+   "flow": "数据 → 报告 → 月度会",
+   "acceptance": "川渝、非川渝有效名单和成本对比月目标",
+   "keywords": [
+    "月度复盘",
+    "流量月报",
+    "月度数据报告"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W06",
+   "type": "公域投放",
+   "name": "线索分配和画像补齐",
+   "priority": "P1",
+   "owner": "苏雨晴",
+   "stdText": "每天",
+   "hours": 1,
+   "leadDays": 0,
+   "flow": "线索进系统 → 销售填画像 → 抽查",
+   "acceptance": "复盘会前画像字段完整度九成以上",
+   "keywords": [
+    "线索",
+    "画像",
+    "留资",
+    "分配名单"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W07",
+   "type": "小红书内容",
+   "name": "选题会",
+   "priority": "P2",
+   "owner": "林子涵",
+   "stdText": "每周1次，1小时",
+   "hours": 1,
+   "leadDays": 0,
+   "flow": "对标笔记 → 过会 → 分工",
+   "acceptance": "下周选题表：标题、负责人、上线日",
+   "keywords": [
+    "选题"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W08",
+   "type": "小红书内容",
+   "name": "笔记文案",
+   "priority": "P2",
+   "owner": "林子涵",
+   "stdText": "1天/篇",
+   "hours": 6,
+   "leadDays": 0,
+   "flow": "文案 → 违禁词和口径自查 → 交设计",
+   "acceptance": "交给设计时已定稿，无违禁词，口径对得上口径表",
+   "keywords": [
+    "笔记文案",
+    "文案",
+    "城市来信",
+    "100问",
+    "公众号",
+    "推文"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W09",
+   "type": "小红书内容",
+   "name": "笔记发布",
+   "priority": "P2",
+   "owner": "苏雨晴",
+   "stdText": "按排期当天",
+   "hours": 0.5,
+   "leadDays": 0,
+   "flow": "终稿 → 发布 → 链接回填",
+   "acceptance": "按排期日发出，链接写回需求池",
+   "keywords": [
+    "笔记发布",
+    "发布笔记",
+    "发笔记",
+    "发布小红书"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W10",
+   "type": "小红书内容",
+   "name": "矩阵号批量内容",
+   "priority": "P2",
+   "owner": "苏雨晴",
+   "stdText": "1天/5篇",
+   "hours": 6,
+   "leadDays": 0,
+   "flow": "工作台生成 → 人工逐篇审 → 分发 → 次日回收数据",
+   "acceptance": "每篇过一遍口径；次日数据回收进表",
+   "keywords": [
+    "矩阵号",
+    "矩阵",
+    "员工号",
+    "批量"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W11",
+   "type": "视频内容",
+   "name": "视频脚本",
+   "priority": "P2",
+   "owner": "苏雨晴",
+   "stdText": "2天/条",
+   "hours": 12,
+   "leadDays": 0,
+   "flow": "参考 → 脚本 → 过会 → 定稿 → 排拍摄",
+   "acceptance": "定稿含分镜、镜头清单、出镜人、拍摄日",
+   "keywords": [
+    "脚本",
+    "分镜"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W12",
+   "type": "视频内容",
+   "name": "视频拍摄",
+   "priority": "P1",
+   "owner": "苏雨晴",
+   "stdText": "1～3天/条",
+   "hours": 12,
+   "leadDays": 0,
+   "flow": "物料采买 → 拍摄 → 素材入库",
+   "acceptance": "素材当天入库，对照镜头清单不缺镜头",
+   "keywords": [
+    "拍摄",
+    "出镜",
+    "采买"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W13",
+   "type": "视频内容",
+   "name": "视频剪辑",
+   "priority": "P2",
+   "owner": "林子涵",
+   "stdText": "2天/条",
+   "hours": 12,
+   "leadDays": 0,
+   "flow": "粗剪 → 审 → 精剪 → 字幕口径核对",
+   "acceptance": "成片字幕无错别字，口径对得上口径表",
+   "keywords": [
+    "剪辑",
+    "粗剪",
+    "精剪",
+    "字幕",
+    "成片"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W14",
+   "type": "视频内容",
+   "name": "工厂端素材（工厂）",
+   "priority": "P2",
+   "owner": "林子涵",
+   "stdText": "回传后3天整理完",
+   "hours": 6,
+   "leadDays": 0,
+   "flow": "拍摄要求 → 回传 → 翻译字幕 → 入库",
+   "acceptance": "拍摄要求书面发出；素材按日期和场景入库",
+   "keywords": [
+    "工厂",
+    "工厂端",
+    "工厂素材"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W15",
+   "type": "视频内容",
+   "name": "三方创意、广告公司",
+   "priority": "P2",
+   "owner": "林子涵",
+   "stdText": "按合同节点",
+   "hours": 3,
+   "leadDays": 0,
+   "flow": "提案 → 修改 → 确认 → 交付",
+   "acceptance": "每个节点有书面确认记录",
+   "keywords": [
+    "广告公司",
+    "三方创意",
+    "提案"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W16",
+   "type": "达人种草",
+   "name": "达人招募筛选",
+   "priority": "P2",
+   "owner": "苏雨晴",
+   "stdText": "每月第1周",
+   "hours": 6,
+   "leadDays": 0,
+   "flow": "发需求说明 → 招募 → 名单确认",
+   "acceptance": "名单含粉丝量、报价、档期，林子涵确认",
+   "keywords": [
+    "达人招募",
+    "招募",
+    "筛选达人"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W17",
+   "type": "达人种草",
+   "name": "寄样",
+   "priority": "P2",
+   "owner": "苏雨晴",
+   "stdText": "确认后2天内",
+   "hours": 1,
+   "leadDays": 0,
+   "flow": "确认 → 寄出 → 登记单号",
+   "acceptance": "单号登记进表",
+   "keywords": [
+    "寄样",
+    "寄品",
+    "单号"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W18",
+   "type": "达人种草",
+   "name": "审稿发布",
+   "priority": "P2",
+   "owner": "苏雨晴",
+   "stdText": "收稿当天",
+   "hours": 1,
+   "leadDays": 0,
+   "flow": "收稿 → 口径和违禁词核对 → 发布 → 登记链接",
+   "acceptance": "发布链接登记；素材3天内入库",
+   "keywords": [
+    "审稿",
+    "达人稿件",
+    "达人发布",
+    "催稿"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W19",
+   "type": "电商店铺",
+   "name": "商品上架",
+   "priority": "P1",
+   "owner": "苏雨晴",
+   "stdText": "价格定后2天",
+   "hours": 6,
+   "leadDays": 0,
+   "flow": "价格审批 → 资质 → 主图详情 → 违禁词核验 → 上架",
+   "acceptance": "各平台规则核对清单全部打勾；到手价截图核验",
+   "keywords": [
+    "上架",
+    "开通店铺",
+    "链接上线"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W20",
+   "type": "电商店铺",
+   "name": "主图、详情页",
+   "priority": "P1",
+   "owner": "许嘉怡",
+   "stdText": "3～5天",
+   "hours": 24,
+   "leadDays": 0,
+   "flow": "素材 → 设计 → 林子涵审 → 违禁词核验 → 交付",
+   "acceptance": "全平台尺寸齐全；口径正确；交付当天上传素材库",
+   "keywords": [
+    "主图",
+    "详情页",
+    "头图",
+    "卖点图"
+   ],
+   "needsContent": true,
+   "enabled": true
+  },
+  {
+   "id": "W21",
+   "type": "电商店铺",
+   "name": "第三方代运营对接",
+   "priority": "P2",
+   "owner": "苏雨晴",
+   "stdText": "每周同步一次",
+   "hours": 2,
+   "leadDays": 0,
+   "flow": "需求 → 对接 → 周进度",
+   "acceptance": "每周一份进度：上架、发货、问题",
+   "keywords": [
+    "代运营"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W22",
+   "type": "设计出品",
+   "name": "节日节气海报",
+   "priority": "P1",
+   "owner": "许嘉怡",
+   "stdText": "1天，提前3天交付",
+   "hours": 6,
+   "leadDays": 3,
+   "flow": "文案 → 设计 → 审 → 发布",
+   "acceptance": "节日前3天交付；VI规范自查",
+   "keywords": [
+    "节气",
+    "节日",
+    "海报",
+    "大雪",
+    "小雪",
+    "冬至",
+    "立冬",
+    "圣诞",
+    "元旦",
+    "春节",
+    "小寒",
+    "大寒"
+   ],
+   "needsContent": true,
+   "enabled": true
+  },
+  {
+   "id": "W23",
+   "type": "设计出品",
+   "name": "政策海报",
+   "priority": "P1",
+   "owner": "许嘉怡",
+   "stdText": "半天",
+   "hours": 3,
+   "leadDays": 0,
+   "flow": "政策文字 → 设计 → 核对数字",
+   "acceptance": "价格政策数字和审批单一致",
+   "keywords": [
+    "政策海报",
+    "接龙海报",
+    "价格海报"
+   ],
+   "needsContent": true,
+   "enabled": true
+  },
+  {
+   "id": "W24",
+   "type": "设计出品",
+   "name": "合伙人和销售物料、PPT",
+   "priority": "P2",
+   "owner": "许嘉怡",
+   "stdText": "物料1天，PPT 2天",
+   "hours": 6,
+   "leadDays": 0,
+   "flow": "需求附内容 → 设计 → 审 → 交付",
+   "acceptance": "需求方确认；源文件入素材库",
+   "keywords": [
+    "PPT",
+    "合伙人",
+    "销售物料",
+    "折页",
+    "名片",
+    "易拉宝"
+   ],
+   "needsContent": true,
+   "enabled": true
+  },
+  {
+   "id": "W25",
+   "type": "设计出品",
+   "name": "包装和产品渲染",
+   "priority": "P2",
+   "owner": "许嘉怡",
+   "stdText": "3～5天",
+   "hours": 24,
+   "leadDays": 0,
+   "flow": "参数确认 → 建模渲染 → 确认效果",
+   "acceptance": "颜色材质和实物一致；多角度图齐全",
+   "keywords": [
+    "渲染",
+    "包装",
+    "效果图",
+    "建模"
+   ],
+   "needsContent": true,
+   "enabled": true
+  },
+  {
+   "id": "W26",
+   "type": "设计出品",
+   "name": "临时急件",
+   "priority": "P0",
+   "owner": "许嘉怡",
+   "stdText": "当天",
+   "hours": 4,
+   "leadDays": 0,
+   "flow": "需求方 → 林子涵批准插队 → 设计",
+   "acceptance": "林子涵确认插队并写明顺延哪项；修改不超过3轮",
+   "keywords": [
+    "急件",
+    "紧急设计",
+    "加急"
+   ],
+   "needsContent": true,
+   "enabled": true
+  },
+  {
+   "id": "W27",
+   "type": "线下活动物料",
+   "name": "活动物料设计和制作",
+   "priority": "P1",
+   "owner": "许嘉怡",
+   "stdText": "设计2～3天 + 制作2～3天",
+   "hours": 15,
+   "leadDays": 7,
+   "flow": "物料清单 → 设计 → 审 → 制作对接 → 现场验收",
+   "acceptance": "活动前7天下单；到货按清单清点",
+   "keywords": [
+    "沙龙",
+    "展会",
+    "摊位",
+    "网球场",
+    "活动物料",
+    "背景板",
+    "手举牌",
+    "展架"
+   ],
+   "needsContent": true,
+   "enabled": true
+  },
+  {
+   "id": "W28",
+   "type": "营销策划",
+   "name": "营销方案、提报",
+   "priority": "P1",
+   "owner": "林子涵",
+   "stdText": "3～5天",
+   "hours": 24,
+   "leadDays": 0,
+   "flow": "目标 → 方案 → 过会 → 拆任务进需求池",
+   "acceptance": "方案拆成任务，每个任务有负责人和交付日",
+   "keywords": [
+    "营销方案",
+    "提报",
+    "策划案",
+    "推广方案",
+    "活动方案"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W29",
+   "type": "合规与口径",
+   "name": "宣传口径更正",
+   "priority": "P0",
+   "owner": "林子涵",
+   "stdText": "24小时内",
+   "hours": 6,
+   "leadDays": 0,
+   "flow": "口径更新 → 改口径表 → 全量替换",
+   "acceptance": "自有、三方、素材库替换清单逐项打勾",
+   "keywords": [
+    "口径",
+    "面积",
+    "全量替换"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W30",
+   "type": "合规与口径",
+   "name": "违禁词整改",
+   "priority": "P0",
+   "owner": "苏雨晴",
+   "stdText": "高风险24小时内，其余按排期",
+   "hours": 4,
+   "leadDays": 0,
+   "flow": "筛查 → 分级 → 修改或隐藏 → 登记",
+   "acceptance": "整改台账：账号、链接、处理方式",
+   "keywords": [
+    "违禁词",
+    "违规",
+    "整改",
+    "极限词"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W31",
+   "type": "合规与口径",
+   "name": "商品下架",
+   "priority": "P0",
+   "owner": "苏雨晴",
+   "stdText": "2小时内",
+   "hours": 2,
+   "leadDays": 0,
+   "flow": "指令 → 全平台下架 → 通知三方",
+   "acceptance": "全平台截图确认；三方回复确认",
+   "keywords": [
+    "下架"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W32",
+   "type": "素材库",
+   "name": "素材上传归档",
+   "priority": "P3",
+   "owner": "各自",
+   "stdText": "交付后2天内",
+   "hours": 1,
+   "leadDays": 0,
+   "flow": "交付 → 命名 → 分类上传",
+   "acceptance": "按“产品/用途/日期”命名，能搜到",
+   "keywords": [
+    "素材上传",
+    "归档",
+    "素材库",
+    "素材整理"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W33",
+   "type": "数据与系统",
+   "name": "技术提需（看板、系统）",
+   "priority": "P2",
+   "owner": "苏雨晴",
+   "stdText": "需求文档1天",
+   "hours": 6,
+   "leadDays": 0,
+   "flow": "需求文档 → 技术评估 → 开发 → 验收",
+   "acceptance": "需求文档有验收用例；按用例逐条验收",
+   "keywords": [
+    "技术提需",
+    "看板",
+    "系统优化",
+    "后台",
+    "需求文档",
+    "OKR"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W34",
+   "type": "工具与AI",
+   "name": "工具试用",
+   "priority": "P3",
+   "owner": "指定人",
+   "stdText": "每次不超过2天",
+   "hours": 6,
+   "leadDays": 0,
+   "flow": "试用 → 出结论",
+   "acceptance": "结论只有三种：用、不用、改了再用",
+   "keywords": [
+    "试用",
+    "WorkBuddy",
+    "可灵",
+    "模力漫",
+    "AI工具",
+    "智能体",
+    "工作流"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W35",
+   "type": "部门管理",
+   "name": "周会排优先级",
+   "priority": "P1",
+   "owner": "林子涵",
+   "stdText": "每周一1小时",
+   "hours": 1,
+   "leadDays": 0,
+   "flow": "需求池 → 排序 → 写回",
+   "acceptance": "本周优先级表写回需求池",
+   "keywords": [
+    "周会"
+   ],
+   "needsContent": false,
+   "enabled": true
+  },
+  {
+   "id": "W36",
+   "type": "部门管理",
+   "name": "月度设计需求会",
+   "priority": "P1",
+   "owner": "许嘉怡",
+   "stdText": "每月20日开会、22日收齐",
+   "hours": 2,
+   "leadDays": 0,
+   "flow": "收集 → 评估工作量 → 排期",
+   "acceptance": "下月设计排期表写回需求池",
+   "keywords": [
+    "设计需求会",
+    "设计排期会"
+   ],
+   "needsContent": false,
+   "enabled": true
+  }
+ ]
+}

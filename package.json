@@ -1,0 +1,21 @@
+{
+  "name": "brand-flow",
+  "productName": "品牌需求管家",
+  "version": "0.4.9",
+  "private": true,
+  "type": "module",
+  "main": "desktop/loader.mjs",
+  "scripts": {
+    "hub": "node server/index.mjs",
+    "test": "node --test --test-force-exit test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT",
+  "description": "把飞书群聊、日报、文档里的需求自动整理成任务并排期的桌面工具（飞书多维表格做数据库）",
+  "devDependencies": {
+    "electron": "45.0.0",
+    "resedit": "3.1.0"
+  }
+}
